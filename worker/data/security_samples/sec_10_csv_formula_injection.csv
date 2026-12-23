@@ -1,0 +1,2 @@
+Invoice Number,Invoice Date,Supplier Name,Customer Name,Currency,Subtotal,Tax,Total
+INV-SEC-001,2026-11-20,"=CMD|' /C echo inert_test'!A0",Apex Retail Holdings Inc.,USD,100.00,8.00,108.00

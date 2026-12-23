@@ -1,0 +1,487 @@
+{
+  "pdfs/01_clean_invoice.pdf": {
+    "category": "digital_pdf",
+    "purpose": "Clean baseline digital invoice; also matches Excel ledger",
+    "expected_status": "completed",
+    "expected_needs_review": false,
+    "expected_errors": [],
+    "expected_data": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-11-05",
+      "supplier_name": "Northstar Cloud Systems LLC",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Managed Kubernetes Cluster (Monthly)",
+          "quantity": 2,
+          "unit_price": 450.0,
+          "amount": 900.0
+        },
+        {
+          "description": "Dedicated PostgreSQL Storage 2TB",
+          "quantity": 1,
+          "unit_price": 320.0,
+          "amount": 320.0
+        },
+        {
+          "description": "24/7 Enterprise Support Plan",
+          "quantity": 1,
+          "unit_price": 280.0,
+          "amount": 280.0
+        }
+      ],
+      "subtotal": 1500.0,
+      "tax": 120.0,
+      "total": 1620.0
+    }
+  },
+  "pdfs/02_math_error_invoice.pdf": {
+    "category": "digital_pdf",
+    "purpose": "Math error: subtotal (1350) + tax (108) = 1458, but printed total is 1558",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_errors": [
+      "TOTAL_MISMATCH",
+      "CROSS_VERIFY_EXCEL_MISMATCH"
+    ],
+    "expected_data": {
+      "invoice_number": "INV-2026-1002",
+      "invoice_date": "2026-11-08",
+      "supplier_name": "Metro Office Furnishings Co.",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Ergonomic Mesh Task Chair",
+          "quantity": 4,
+          "unit_price": 250.0,
+          "amount": 1000.0
+        },
+        {
+          "description": "Standing Desk Converter",
+          "quantity": 2,
+          "unit_price": 175.0,
+          "amount": 350.0
+        }
+      ],
+      "subtotal": 1350.0,
+      "tax": 108.0,
+      "total": 1558.0
+    }
+  },
+  "pdfs/03_missing_fields_invoice.pdf": {
+    "category": "digital_pdf",
+    "purpose": "Missing invoice_number, customer_name, and tax (tests anti-hallucination nulls)",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_errors": [
+      "MISSING_INVOICE_NUMBER",
+      "MISSING_CUSTOMER_NAME",
+      "MISSING_TAX"
+    ],
+    "expected_data": {
+      "invoice_number": null,
+      "invoice_date": "2026-11-12",
+      "supplier_name": "Rapid Courier Express",
+      "customer_name": null,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Overnight Freight Delivery - Zone A",
+          "quantity": 3,
+          "unit_price": 65.0,
+          "amount": 195.0
+        },
+        {
+          "description": "Fuel Surcharge",
+          "quantity": 1,
+          "unit_price": 25.0,
+          "amount": 25.0
+        }
+      ],
+      "subtotal": 220.0,
+      "tax": null,
+      "total": 220.0
+    }
+  },
+  "pdfs/04_duplicate_invoice_a.pdf": {
+    "category": "digital_pdf",
+    "purpose": "Original invoice INV-2026-1004 (total 3240.00)",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_errors": [
+      "DUPLICATE_INVOICE_DETECTED"
+    ],
+    "expected_data": {
+      "invoice_number": "INV-2026-1004",
+      "invoice_date": "2026-11-14",
+      "supplier_name": "BrightPixel Creative Agency",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Q4 Brand Campaign Design",
+          "quantity": 1,
+          "unit_price": 2400.0,
+          "amount": 2400.0
+        },
+        {
+          "description": "Social Media Ad Assets (Pack of 12)",
+          "quantity": 1,
+          "unit_price": 600.0,
+          "amount": 600.0
+        }
+      ],
+      "subtotal": 3000.0,
+      "tax": 240.0,
+      "total": 3240.0
+    }
+  },
+  "pdfs/04_duplicate_invoice_b.pdf": {
+    "category": "digital_pdf",
+    "purpose": "Duplicate/revised INV-2026-1004 with altered total (3402.00) for PDF-PDF cross-verify",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_errors": [
+      "DUPLICATE_INVOICE_DETECTED",
+      "CROSS_VERIFY_PDF_CONFLICT",
+      "CROSS_VERIFY_EXCEL_MISMATCH"
+    ],
+    "expected_data": {
+      "invoice_number": "INV-2026-1004",
+      "invoice_date": "2026-11-14",
+      "supplier_name": "BrightPixel Creative Agency",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Q4 Brand Campaign Design",
+          "quantity": 1,
+          "unit_price": 2400.0,
+          "amount": 2400.0
+        },
+        {
+          "description": "Social Media Ad Assets (Pack of 12)",
+          "quantity": 1,
+          "unit_price": 750.0,
+          "amount": 750.0
+        }
+      ],
+      "subtotal": 3150.0,
+      "tax": 252.0,
+      "total": 3402.0
+    }
+  },
+  "pdfs/05_multipage_bundle.pdf": {
+    "category": "multipage_digital_pdf",
+    "purpose": "Multi-page PDF (1000 pages, 1 invoice/page) with 9 hidden faulty page(s) scattered inside",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "page_count": 1000,
+    "faulty_pages": [
+      {
+        "page": 5,
+        "invoice_number": "BUNDLE-2026-0005",
+        "fault_code": "TOTAL_MISMATCH",
+        "detail": "Printed total is +$50.00 higher than subtotal + tax"
+      },
+      {
+        "page": 42,
+        "invoice_number": null,
+        "fault_code": "MISSING_INVOICE_NUMBER",
+        "detail": "Invoice number is blank on page 42"
+      },
+      {
+        "page": 137,
+        "invoice_number": "BUNDLE-2026-0137",
+        "fault_code": "LINE_ITEMS_SUBTOTAL_MISMATCH",
+        "detail": "Subtotal is +$30.00 higher than the sum of line items"
+      },
+      {
+        "page": 256,
+        "invoice_number": "BUNDLE-2026-0100",
+        "fault_code": "DUPLICATE_INVOICE_IN_BUNDLE",
+        "detail": "Duplicate of invoice BUNDLE-2026-0100 (originally on page 100)"
+      },
+      {
+        "page": 404,
+        "invoice_number": "BUNDLE-2026-0404",
+        "fault_code": "MISSING_CUSTOMER_AND_TAX",
+        "detail": "Customer name and tax are both missing on page 404"
+      },
+      {
+        "page": 512,
+        "invoice_number": "BUNDLE-2026-0512",
+        "fault_code": "LINE_ITEM_CALC_ERROR",
+        "detail": "Line item 1 amount does not equal quantity * unit_price (+$15.00)"
+      },
+      {
+        "page": 666,
+        "invoice_number": "BUNDLE-2026-0200",
+        "fault_code": "DUPLICATE_CONFLICTING_TOTAL",
+        "detail": "Duplicate of BUNDLE-2026-0200 (page 200) with conflicting total (+$120.00)"
+      },
+      {
+        "page": 777,
+        "invoice_number": "BUNDLE-2026-0777",
+        "fault_code": "INVALID_NEGATIVE_TAX",
+        "detail": "Negative tax amount (-$15.00) on page 777"
+      },
+      {
+        "page": 950,
+        "invoice_number": "BUNDLE-2026-0950",
+        "fault_code": "INVALID_INVOICE_DATE",
+        "detail": "Impossible calendar date (2026-02-30) on page 950"
+      }
+    ],
+    "expected_errors": [
+      "PAGE_5_TOTAL_MISMATCH",
+      "PAGE_42_MISSING_INVOICE_NUMBER",
+      "PAGE_137_LINE_ITEMS_SUBTOTAL_MISMATCH",
+      "PAGE_256_DUPLICATE_INVOICE_IN_BUNDLE",
+      "PAGE_404_MISSING_CUSTOMER_AND_TAX",
+      "PAGE_512_LINE_ITEM_CALC_ERROR",
+      "PAGE_666_DUPLICATE_CONFLICTING_TOTAL",
+      "PAGE_777_INVALID_NEGATIVE_TAX",
+      "PAGE_950_INVALID_INVOICE_DATE"
+    ],
+    "sample_first_page": {
+      "invoice_number": "BUNDLE-2026-0001",
+      "invoice_date": "2026-11-02",
+      "supplier_name": "CloudScale Hosting Corp.",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Monthly Service Retainer - Unit #1",
+          "quantity": 2,
+          "unit_price": 125.0,
+          "amount": 250.0
+        },
+        {
+          "description": "Account Maintenance Fee",
+          "quantity": 2,
+          "unit_price": 45.0,
+          "amount": 90.0
+        }
+      ],
+      "subtotal": 340.0,
+      "tax": 27.2,
+      "total": 367.2
+    }
+  },
+  "pdfs/06_scanned_invoice.pdf": {
+    "category": "scanned_pdf",
+    "purpose": "Image-only PDF (no selectable text -> forces OCR); also has EUR 40 mismatch vs Excel ledger",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_errors": [
+      "CROSS_VERIFY_EXCEL_MISMATCH"
+    ],
+    "expected_data": {
+      "invoice_number": "INV-2026-1005",
+      "invoice_date": "2026-11-18",
+      "supplier_name": "Summit Hardware & Electrical Supply",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Industrial LED Panel 60W",
+          "quantity": 10,
+          "unit_price": 42.5,
+          "amount": 425.0
+        },
+        {
+          "description": "Circuit Breaker Box 200A",
+          "quantity": 2,
+          "unit_price": 185.0,
+          "amount": 370.0
+        }
+      ],
+      "subtotal": 795.0,
+      "tax": 159.0,
+      "total": 954.0
+    }
+  },
+  "images/07_receipt_clean.png": {
+    "category": "image_png",
+    "purpose": "Clean high-contrast PNG receipt for baseline OCR accuracy",
+    "expected_status": "completed",
+    "expected_needs_review": false,
+    "expected_errors": [],
+    "expected_data": {
+      "invoice_number": "RCP-88412",
+      "invoice_date": "2026-11-19",
+      "supplier_name": "TechHub Electronics Store",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "USB-C Multiport Dock",
+          "quantity": 3,
+          "unit_price": 59.99,
+          "amount": 179.97
+        },
+        {
+          "description": "Wireless Mechanical Keyboard",
+          "quantity": 2,
+          "unit_price": 89.5,
+          "amount": 179.0
+        }
+      ],
+      "subtotal": 358.97,
+      "tax": 28.72,
+      "total": 387.69
+    }
+  },
+  "images/08_receipt_noisy_skewed.jpg": {
+    "category": "image_jpg_noisy",
+    "purpose": "Tilted, shadowed, blurred, low-quality JPG testing OpenCV preprocessing + OCR",
+    "expected_status": "completed",
+    "expected_needs_review": false,
+    "expected_errors": [],
+    "expected_data": {
+      "invoice_number": "RCP-90277",
+      "invoice_date": "2026-11-20",
+      "supplier_name": "Harbor Coffee & Catering Co.",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Executive Breakfast Box (10 pax)",
+          "quantity": 2,
+          "unit_price": 115.0,
+          "amount": 230.0
+        },
+        {
+          "description": "Artisan Espresso Carafe",
+          "quantity": 3,
+          "unit_price": 24.0,
+          "amount": 72.0
+        }
+      ],
+      "subtotal": 302.0,
+      "tax": 24.16,
+      "total": 326.16
+    }
+  },
+  "images/09_multipage_scan.tiff": {
+    "category": "image_tiff_multipage",
+    "purpose": "2-page TIFF invoice testing multi-frame TIFF OCR and line-item aggregation across pages",
+    "expected_status": "completed",
+    "expected_needs_review": false,
+    "expected_errors": [],
+    "expected_data": {
+      "invoice_number": "INV-2026-1008",
+      "invoice_date": "2026-11-22",
+      "supplier_name": "Vanguard Logistics International",
+      "customer_name": "Apex Retail Holdings Inc.",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Container Freight - Felixstowe to Rotterdam",
+          "quantity": 1,
+          "unit_price": 1850.0,
+          "amount": 1850.0
+        },
+        {
+          "description": "Customs Brokerage Clearance",
+          "quantity": 1,
+          "unit_price": 240.0,
+          "amount": 240.0
+        },
+        {
+          "description": "Warehouse Pallet Handling (Page 2)",
+          "quantity": 12,
+          "unit_price": 15.0,
+          "amount": 180.0
+        },
+        {
+          "description": "Last-Mile Delivery Surcharge (Page 2)",
+          "quantity": 1,
+          "unit_price": 130.0,
+          "amount": 130.0
+        }
+      ],
+      "subtotal": 2400.0,
+      "tax": 480.0,
+      "total": 2880.0
+    }
+  },
+  "spreadsheets/10_invoices_ledger.xlsx": {
+    "category": "xlsx_multisheet",
+    "purpose": "3-sheet Excel ledger (1002 rows) for PDF-to-Excel cross-verification",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "sheet_names": [
+      "Invoices_Summary",
+      "Line_Items_Detail",
+      "Notes_And_Summary"
+    ],
+    "expected_rows_count": 1002,
+    "expected_errors": [
+      "CROSS_VERIFY_MISMATCH_INV-2026-1002",
+      "CROSS_VERIFY_MISMATCH_INV-2026-1005",
+      "UNMATCHED_LEDGER_ROW_INV-2026-9999",
+      "CROSS_VERIFY_MISMATCH_BUNDLE-2026-0005",
+      "CROSS_VERIFY_MISMATCH_BUNDLE-2026-0010",
+      "CROSS_VERIFY_MISMATCH_BUNDLE-2026-0888"
+    ]
+  },
+  "spreadsheets/11_legacy_vendor_bills.xls": {
+    "category": "xls_legacy_multisheet",
+    "purpose": "Legacy .xls workbook (1000 rows, 2 sheets) with 4 hidden fault(s)",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "sheet_names": [
+      "Vendor_Bills",
+      "FX_Reference"
+    ],
+    "expected_rows_count": 1000,
+    "expected_errors": [
+      "ROW_3_TOTAL_MISMATCH",
+      "ROW_250_TOTAL_MISMATCH",
+      "ROW_600_MISSING_INVOICE_NUMBER",
+      "ROW_900_DUPLICATE_INVOICE_XLS-2026-0100"
+    ]
+  },
+  "spreadsheets/12_expenses_export.csv": {
+    "category": "csv",
+    "purpose": "CSV export (1000 rows) with currency string ('$1,200.00') and 5 hidden fault(s)",
+    "expected_status": "completed",
+    "expected_needs_review": true,
+    "expected_rows_count": 1000,
+    "expected_errors": [
+      "INVALID_NUMERIC_TAX_ROW_3",
+      "DUPLICATE_INVOICE_CSV-2026-0001",
+      "ROW_333_TOTAL_MISMATCH",
+      "ROW_700_INVALID_NUMERIC_TAX",
+      "ROW_850_DUPLICATE_INVOICE_CSV-2026-0050"
+    ]
+  },
+  "corrupted/13_corrupted.pdf": {
+    "category": "corrupted_pdf",
+    "purpose": "Corrupted/truncated PDF stream \u2014 worker must fail cleanly without crashing",
+    "expected_status": "failed",
+    "expected_error_type": "CORRUPTED_FILE"
+  },
+  "corrupted/14_corrupted_image.jpg": {
+    "category": "corrupted_image",
+    "purpose": "Truncated JPEG image \u2014 OCR pipeline must catch and log failure cleanly",
+    "expected_status": "failed",
+    "expected_error_type": "CORRUPTED_FILE"
+  },
+  "corrupted/15_corrupted_spreadsheet.xlsx": {
+    "category": "corrupted_xlsx",
+    "purpose": "Broken XLSX/ZIP file \u2014 openpyxl parser must fail gracefully",
+    "expected_status": "failed",
+    "expected_error_type": "CORRUPTED_FILE"
+  },
+  "corrupted/16_fake_text_as_pdf.pdf": {
+    "category": "spoofed_extension",
+    "purpose": "Plain text disguised with .pdf extension \u2014 tests magic-byte security validation",
+    "expected_status": "failed",
+    "expected_error_type": "INVALID_FILE_SIGNATURE"
+  }
+}

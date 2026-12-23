@@ -1,0 +1,2 @@
+Hello! This is actually a plain text file renamed to .pdf.
+Your backend magic-byte validation should reject or fail it gracefully.

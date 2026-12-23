@@ -1,0 +1,405 @@
+  Here is the complete, finalized architecture for your system—with all decisions locked in (Next.js + Local MongoDB [DB & Job Queue] + Python Worker + Gemini API + Local ChromaDB, zero Docker required).
+  ──────
+  1. System Architecture Diagram
+
+                            ┌───────────────────────────────────────┐
+                            │      USER BROWSER (Next.js UI)        │
+                            │  1. Dashboard & Multi-File Upload     │
+                            │  2. Document Inspector & Edit Form    │
+                            │  3. Cross-Verification (PDF↔PDF/XLS)  │
+                            │  4. Keyword + Semantic Search         │
+                            └───────────────────┬───────────────────┘
+                                                │ HTTP (REST API)
+                                                ▼
+                            ┌───────────────────────────────────────┐
+                            │    Next.js Backend (/api/* routes)    │
+                            │  • File security (magic bytes, SHA256)│
+                            │  • Saves raw files to storage/uploads │
+                            │  • Inserts jobs & reads/updates data  │
+                            │  • Re-validates on manual edits       │
+                            └─────────┬─────────────────┬───────────┘
+                                      │                 │
+                           Read/Write │                 │ Semantic Search Query
+                           & Enqueue  │                 │ (HTTP to localhost:8001)
+                                      ▼                 ▼
+                        ┌───────────────────┐     ┌──────────────────────────────────┐
+                        │   Local MongoDB   │     │      Python Worker + Search      │
+                        │  • documents      │◄────┤  1. Claims queued job atomically │
+                        │  • jobs (Queue!)  │     │  2. Parse PDF / OCR / Excel / CSV│
+                        │  • invoices       │     │  3. Gemini JSON Extraction       │
+                        │  • crossVerifs    │     │  4. Decimal Math + Cross-Verify  │
+                        └───────────────────┘     │  5. Gemini 768D Embeddings       │
+                                                  └─────────┬──────────────┬─────────┘
+                                                            │              │
+                                                  API calls │              │ Store & Query
+                                                 (IPv4 fix) │              │ 768D Vectors
+                                                            ▼              ▼
+                                                  ┌──────────────┐  ┌────────────────┐
+                                                  │  Gemini API  │  │ Local ChromaDB │
+                                                  │ • Flash LLM  │  │ (storage/      │
+                                                  │ • Embedding  │  │  chroma_db/)   │
+                                                  └──────────────┘  └────────────────┘
+  ──────
+  2. End-to-End Pipeline (6 Steps from Upload to Review)
+
+  1. Upload & Security Check (Next.js API)
+      • User drops multiple files (PDF, JPG, PNG, TIFF, XLSX, XLS, CSV).
+      • Next.js checks file size, magic bytes (blocks fake extensions like 16_fake_text_as_pdf.pdf), and computes a SHA-256 hash.
+      • Saves original files untouched to storage\uploads\ (legal audit proof).
+      • Creates a documents entry (status: "queued") and a jobs ticket (status: "queued") in MongoDB, then responds immediately without blocking.
+  2. Background Processing (Python Worker — Task 1)
+      • Python polls MongoDB's jobs collection and atomically claims the next queued job (find_one_and_update).
+      • Routes by file type:
+          • Digital PDFs (PyMuPDF): Streams page-by-page (constant low RAM even for 1,000 pages) and updates live progress (processedPages / totalPages).
+          • Scanned PDFs & Images (OpenCV + RapidOCR): Cleans blurry/skewed scans (grayscale → deskew → denoise → contrast), handles multi-page TIFFs, and extracts text via OCR.
+          • Spreadsheets (openpyxl / xlrd / csv): Parses all sheets in .xlsx, legacy .xls, and .csv.
+          • Corrupted Files: Caught cleanly → marks document "failed" with a clear error code without crashing the worker.
+
+  3. AI Extraction (Python Worker + Gemini Flash — Task 2)
+      • Converts unstructured PDF/OCR text into strict JSON:
+      invoice_number, invoice_date, supplier_name, customer_name, subtotal, tax, total, currency, line_items[].
+      • Anti-hallucination: Prompt + JSON schema require null whenever a field is missing or unreadable (never guesses).
+      • 1,000-Page Speed Strategy: Spreadsheets map columns directly (no per-row LLM calls); large digital PDFs use a fast structured parser + batched concurrent Gemini calls for unstructured/scanned/low-
+      confidence pages.
+  4. Deterministic Validation & Cross-Verification (Python Code — Task 3)
+      • Pure Python code using exact Decimal math (never AI for math!):
+          • Missing required fields (invoice_number, supplier_name, total, etc.).
+          • Invalid numbers (N/A, TBD, negative tax) and invalid dates (2026-02-30).
+          • Math checks: qty × unit_price == amount, sum(line_items) == subtotal, subtotal + tax == total.
+          • Duplicate detection (inside the same file and across MongoDB).
+          • PDF ↔ PDF Cross-Verification: Flags duplicate invoice numbers with conflicting totals/line items.
+          • PDF ↔ Excel/CSV Cross-Verification: Compares extracted PDF invoices against uploaded spreadsheet ledgers and flags amount mismatches or missing invoices.
+      • Any failing record gets needsReview: true with exact location (page or sheet + row).
+  5. Database Storage & Semantic Indexing (MongoDB + ChromaDB — Task 5)
+      • Saves all extracted records, errors, and cross-verification results into MongoDB.
+      • Sends each invoice summary to Gemini Embedding API (gemini-embedding-001, 768D + L2-normalized) and stores { invoiceId, vector, summary } in local ChromaDB.
+      • Search supports 3 modes:
+          • Keyword / Filter: MongoDB query (supplier, invoice #, status, needsReview, text match).
+          • Semantic: Query → Gemini 768D embedding → ChromaDB cosine-distance lookup → fetch full records from MongoDB.
+          • Hybrid: Combines both rankings.
+
+  6. Review, Manual Corrections & Reprocessing (Next.js UI — Tasks 4 & 6)
+      • User opens any document in Next.js → sees read-only original preview + raw text + red errors on the left, and our editable form on the right.
+      • Saving a correction updates MongoDB, appends an audit entry to manualCorrections[] (old → new value), keeps the original file untouched, and re-runs validation automatically.
+      • Failed jobs have a Reprocess button that re-queues the job in MongoDB.
+
+  ──────
+  3. Tech Stack & Interview Justification
+
+   Layer                 │ Technology                                           │ Why (What to Say in an Interview)
+  ───────────────────────┼──────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Web UI & REST API     │ Next.js (App Router, TypeScript)                     │ Single cohesive full-stack gateway for UI + REST endpoints with fast non-blocking uploads.
+   Database & Job Queue  │ Local MongoDB (mongodb + pymongo)                    │ Invoices have nested lineItems, error arrays, and varying spreadsheet shapes—ideal for document DB. Atomic
+                         │                                                      │ findOneAndUpdate serves as a zero-dependency local queue (easily swappable to Redis/BullMQ in production).
+   Document / OCR Worker │ Python (PyMuPDF, OpenCV, RapidOCR, openpyxl, xlrd)   │ Best ecosystem for streaming 1,000-page PDFs, image preprocessing, OCR, and legacy .xls parsing without blocking Node.js.
+   AI & Embeddings       │ Gemini API (gemini-2.5-flash + gemini-embedding-001) │ Fast structured JSON extraction + 768D L2-normalized embeddings under one API key (with IPv4 DNS fallback for Windows
+                         │                                                      │ reliability).
+   Vector Database       │ Local ChromaDB (hnsw:space=cosine)                   │ Persistent local vector store for fast cosine-distance semantic search with zero external server setup.
+   Testing & Eval        │ pytest + vitest + labeled dataset in data\           │ Automated unit/integration tests plus real measured accuracy, latency, and success/failure rates.
+  ──────
+  4. Final Folder Structure
+
+    T:\Projects\FreeLance\Job Tasks\
+    ├── .env                               # GEMINI_API_KEY, MONGODB_URI (gitignored)
+    ├── .env.example                       # Template for reviewers
+    ├── README.md                          # Setup instructions, architecture & design decisions
+    ├── command.txt                        # Ready-to-copy Windows cmd commands
+    │
+    ├── web\                               # ── NEXT.JS BASE APP (UI + REST API) ──
+    │   ├── package.json
+    │   └── src\
+    │       ├── app\
+    │       │   ├── page.tsx               # Dashboard: Upload + Live Job Monitor + Stats
+    │       │   ├── documents\[id]\page.tsx# Side-by-side Preview + Errors + Editable Form
+    │       │   ├── cross-verify\page.tsx  # PDF↔PDF & PDF↔Excel Discrepancies
+    │       │   ├── search\page.tsx        # Keyword + Semantic + Hybrid Search
+    │       │   └── api\
+    │       │       ├── documents\         # POST upload, GET list, GET [id], GET status, POST reprocess, GET file preview
+    │       │       ├── invoices\[id]\     # PATCH manual correction + auto re-validate
+    │       │       ├── cross-verify\      # GET cross-verification report
+    │       │       ├── search\            # GET keyword / semantic / hybrid search
+    │       │       └── stats\             # GET dashboard metrics
+    │       ├── components\                # Uploader, StatusBadge, InvoiceEditor, NavBar
+    │       └── lib\
+    │           ├── mongodb.ts             # MongoDB client + collection helpers
+    │           ├── validator.ts           # Deterministic Decimal math re-validator
+    │           └── fileSecurity.ts        # Magic-byte check, SHA-256, safe storage paths
+    │
+    ├── worker\                            # ── PYTHON WORKER & SEMANTIC SEARCH SERVICE ──
+    │   ├── requirements.txt
+    │   ├── main.py                        # MongoDB job-queue worker loop
+    │   ├── search_service.py              # Lightweight FastAPI server (localhost:8001) for ChromaDB semantic queries
+    │   ├── config.py                      # Env config + Windows IPv4 DNS fallback
+    │   ├── db\mongo.py                    # PyMongo helpers (jobs, documents, invoices, crossVerifs)
+    │   ├── pipeline\
+    │   │   ├── orchestrator.py            # Runs Stages 1 → 5 & updates live progress
+    │   │   ├── file_validator.py          # Magic-byte & corruption guard
+    │   │   ├── pdf_processor.py           # PyMuPDF page-by-page streaming (digital vs scanned)
+    │   │   ├── ocr_processor.py           # OpenCV preprocessing + RapidOCR (images & scanned PDFs)
+    │   │   ├── spreadsheet_processor.py   # .xlsx, .xls, .csv multi-sheet parser
+    │   │   ├── ai_extractor.py            # Gemini Flash structured JSON extraction + hybrid fast-path
+    │   │   ├── validator.py               # Decimal math, missing fields, dates, duplicates
+    │   │   ├── cross_verifier.py          # PDF↔PDF and PDF↔Excel reconciliation
+    │   │   └── embeddings.py              # Gemini 768D L2-normalized embeddings + ChromaDB
+    │   └── tests\                         # Pytest suite (PDF, OCR, Excel, AI, Validation, Failures)
+    │
+    ├── evaluation\                        # ── TASK 7: BENCHMARK & METRICS ──
+    │   ├── run_eval.py                    # Evaluates pipeline against data\ground_truth\labels.json
+    │   └── report.md                      # Actual measured accuracy, latency, success/failure rates
+    │
+    ├── scripts\
+    │   ├── data_gen\                      # Our sample + 1,000-page/row dataset generators
+    │   └── semantic_demo\                 # Our ChromaDB + Gemini learning visualizer
+    │
+    ├── data\                              # Generated sample & evaluation datasets
+    ├── storage\                           # Runtime uploads & ChromaDB folder (gitignored)
+    └── docs\
+        ├── architecture.md                # Mermaid diagram + MongoDB schema (Deliverable #3)
+        └── ai_prompts_disclosure.md       # Prompts & AI-assisted disclosure (Deliverable #9)
+  ──────
+  5. Step-by-Step Build Order (When You're Ready)
+
+  1. Milestone 1 — Python Core Pipeline (worker\pipeline\): PDF streaming, OpenCV + OCR, Excel/XLS/CSV parsing, Gemini extraction, validation, cross-verification, and ChromaDB embeddings.
+  2. Milestone 2 — MongoDB Worker & Search Service (worker\main.py & search_service.py): Background job polling + local semantic search endpoint.
+  3. Milestone 3 — Next.js REST API (web\src\app\api\): Upload, status, inspect, manual correction + re-validation, reprocess, cross-verify, hybrid search.
+  4. Milestone 4 — Next.js UI (web\src\app\): All 4 clean pages (Dashboard, Side-by-side Inspector/Editor, Cross-Verify, Search).
+  5. Milestone 5 — Automated Tests & Evaluation Report (worker\tests\ + evaluation\): Run tests + generate real measured accuracy/speed metrics on data\.
+  6. Milestone 6 — Polish Deliverables: README.md, docs\architecture.md, docs\ai_prompts_disclosure.md, and walkthrough checklist.
+  ──────
+  How does this complete picture feel? Ready to start Milestone 1, or want to tweak anything first?
+
+────────────────────────────────────────────────────────────
+> okay this is good
+  but we need some more features
+  we are storing a copy of the uploaded files directly in storage
+  for now this device and for future production deployment it could be a virtual machine or any hosting environment
+  if someone uploads a malware it could hack the system or steal data or any other dangerous thing
+  so we need a malware guard too
+  and about the duplication check
+  we need a way to make it scalable
+  cause we are checking the duplicacy in every record we have in our database for each invoice right?
+  as the software gets used and the number of records increases
+  the duplicacy search gets lengthier
+  for example if checking the duplicacy of 1st row of an excel of 1000 row excel file or the 1st page invoice of of a 1000 page pdf takes N time, then checking the 1000th invoice is going to take way more
+  time then N
+  if im not wrong then something like N to the power of 1000
+  right?
+  and this is just gonna jump to a way higher value if we upload another 1000 page pdf or 1000 row excel file
+  right?
+  and we will need a live progressbar for data upload and processing
+  mainly processing
+  cause we will need a way to track and calculate currently how much work is done by our python worker and how much is remaining
+  what do you think about these?
+
+▸ Thought for 29s, 2.5k tokens
+
+  Those are three awesome, senior-level engineering catches—all three directly hit the assignment's "smooth performance, high speed, scalability, reliability, and strong security" requirement and will look
+  fantastic in an interview.
+
+  Here is how we'll design each one cleanly into our architecture:
+  ──────
+  1. Multi-Layer Malware & File Security Guard
+
+  Never trust an uploaded file—even if its name ends in .pdf or .xlsx. We'll add a dedicated Security Gate (in Next.js before saving + in Python before parsing):
+
+  1. Magic-Byte Signature Check: Reads the actual raw header bytes (%PDF-, FF D8 FF, PK\x03\x04, etc.) instead of trusting the filename extension—immediately blocks .exe/.bat/.ps1 scripts renamed to .pdf.
+  2. Active Payload & Malware Scanner (Built-In Static Guard):
+      • PDF Malware Scan: Inspects raw PDF objects for dangerous active content used in real PDF exploits (/JavaScript, /JS, /Launch, /OpenAction, /AA, /EmbeddedFile). If found → rejects & quarantines
+      immediately (MALICIOUS_PAYLOAD_DETECTED).
+      • Excel Macro, XXE & Zip-Bomb Guard: Blocks macro files (.xlsm / hidden vbaProject.bin inside .xlsx), blocks XML External Entity (<!ENTITY) payloads, and checks uncompressed ZIP size before opening
+      so a 1 MB zip bomb can't expand to 10 GB and crash the disk/RAM.
+      • CSV Formula Injection Guard: Flags/neutralizes dangerous leading formula characters (=CMD|, +, -, @) so spreadsheets can't execute commands when opened in Excel.
+      • Image Decompression-Bomb & Polyglot Guard: Enforces Pillow MAX_IMAGE_PIXELS (prevents RAM-bomb images) and scans for embedded executable signatures (MZ / <script>).
+      • Optional Antivirus Hook (Production-Ready): Clean hook to optionally run Windows Defender (MpCmdRun.exe) locally or ClamAV (clamd) in a Linux VM/production server.
+  3. Zero-Execution Storage Hygiene:
+      • Uploaded files are renamed to random UUIDs (e.g., storage\uploads\<uuid>.dat—never the user's filename, preventing ..\..\ path traversal) so the OS can never accidentally execute them.
+      • Previews are served with X-Content-Type-Options: nosniff and sandbox headers.
+      • (Interview point: In production on a VM/cloud, storage\uploads swaps directly to a private S3/Cloud Storage bucket isolated from the app server.)
+
+  ──────
+  2. Scalable Duplicate Detection (Fixing the Slowdown!)
+
+  First, a quick interview math check:
+
+  • Scanning the whole database for each invoice isn't $N^{1000}$, it's $O(N^2)$ (if you have 100,000 rows and check 1,000 new rows without an index, that's 100,000,000 comparisons!). Your instinct is 100%
+  right—without proper indexing, it gets painfully slow as the database grows!
+
+  Here is how we turn $O(N^2)$ into milliseconds—even with 10,000,000 records in MongoDB:
+
+  1. Create a Normalized Fingerprint (dedupKey):
+      • For every invoice, generate a clean hash: sha256(lowercase(supplier_name) + "|" + lowercase(invoice_number)).
+  2. Add a MongoDB B-Tree Index:
+      • invoices.createIndex({ dedupKey: 1 }) and invoices.createIndex({ normalizedInvoiceNumber: 1 }) and documents.createIndex({ fileHash: 1 }).
+      • With a B-Tree index, MongoDB doesn't scan 10 million records—it jumps directly to the exact key in $O(\log N)$ (~23 steps out of 10 million!).
+  3. 3-Tier Fast Deduplication:
+      • Tier 1 (Whole-file duplicate): Single indexed lookup on documents.fileHash catches re-uploaded identical files instantly.
+      • Tier 2 (Inside a 1,000-page PDF / 1,000-row Excel): Track keys in a Python dict (hash table) in memory → $O(1)$ instant lookup (< 1 ms for all 1,000 pages!).
+      • Tier 3 (Against the whole MongoDB database): Instead of running 1,000 separate DB queries, collect all unique dedupKeys from the document and send ONE single batch indexed query:
+      db.invoices.find({ dedupKey: { $in: batch_keys } }).
+      • Same indexed batch $in trick is used for PDF ↔ PDF and PDF ↔ Excel cross-verification!
+      • Result: Whether the database has 100 records or 10,000,000 records, checking a 1,000-page PDF takes ~15–30 milliseconds.
+
+  ──────
+  3. Real-Time Upload & Processing Progress Bar (Stage + % + Remaining + ETA)
+
+  We'll track both phases smoothly:
+
+  1. Upload Progress Bar (Browser → Next.js):
+      • Uses XMLHttpRequest (upload.onprogress) so the user sees live upload bytes & percentage (Uploading 14.2 MB / 18.0 MB — 79%).
+  2. Processing Progress Bar (Python Worker → MongoDB → Next.js UI):
+      • Every document in MongoDB stores a live progress object:
+        {
+          "stage": "extracting",
+          "current": 420,
+          "total": 1000,
+          "percent": 48,
+          "remaining": 580,
+          "itemsPerSec": 35.4,
+          "etaSeconds": 16,
+          "message": "Extracting page 420 of 1,000..."
+        }
+
+      • Weighted Stage Progress (0% → 100%) so the bar moves smoothly from start to finish:
+          • 0% → 5%: Security & Malware Scan
+          • 5% → 75%: Parsing / OCR + AI Extraction (current / total pages or rows)
+          • 75% → 88%: Validation & Cross-Verification
+          • 88% → 100%: Gemini Embeddings & ChromaDB Indexing
+      • Batched DB Updates: For large files (e.g., 1,000 pages), Python writes progress every ~20 items or 0.5 seconds (fast, no DB spam) while the Next.js dashboard polls live every 1 second whenever any
+      job is active (and pauses automatically when everything is done).
+      • What the user sees:
+      [██████████░░░░░░] 64% • Extracting • 640 / 1,000 pages (360 remaining • ~10s left)
+
+  ──────
+  All three additions fit cleanly into our existing architecture with zero extra external services:
+  • worker\pipeline\security_scanner.py + web\src\lib\fileSecurity.ts (Malware & security guard)
+  • Indexed dedupKey + batch $in lookup in worker\db\mongo.py & validator.py (Scalable deduplication)
+  • Live weighted progress tracker in orchestrator.py + XMLHttpRequest upload bar & live polling bar in Next.js UI
+  Everything is now rock-solid. Are we ready to start Milestone 1 (building the Python core processing pipeline inside worker\), or is there anything else you want to add to the design first?
+────────────────────────────────────────────────────────────
+> wait now here are some things need discussion
+  we wont be taking input any zip file
+  what is Excel Macro, XXE ? (and what does these files look like. this is the first time im hearing about them)
+  what is Image Decompression-Bomb & Polyglot Guard ?
+  storage\uploads\<uuid>.dat -> why .dat file?
+  need understanding on Normalized Fingerprint,MongoDB B-Tree Index and 3-Tier Fast Deduplication explaining each tier
+  and uploading-reading progress info will cause too many api calls
+  call api to upload, call api to read
+  what about socket connection for live monitoring
+  but thats going to be complex and we will have the need of a python server to implement socket
+  and i dont want a python server
+  so what can we do about it
+  what about writing the progress on a local nextjs server file and the server will read from that directly to show the progress
+  and as nextjs keeps client and server as one app
+  we might be able to read the progress status from that file and directly show on client avoiding api calls
+  assuming while production deployment nextjs app and python worker will be located inside same machine
+  what do you think about this
+
+▸ Thought for 1m 22s
+
+  Great questions—every single one of these is real-world security and system-design knowledge you'll be glad to have in an interview. Let's go through each one in plain English.
+  ──────
+  1. "We aren't accepting .zip files—so what are Excel Macro, XXE, and Zip-Bomb?"
+  Here is a secret most people don't know: an .xlsx Excel file IS actually a .zip file in disguise!
+  (If you rename any .xlsx file to .zip and open it, you'll see folders full of .xml text files inside—one XML file per spreadsheet tab!)
+
+  Because .xlsx is secretly a ZIP full of XML files, attackers hide 3 attacks inside Excel uploads:
+  1. Excel Macro (vbaProject.bin):
+      • A macro is hidden Visual Basic programming code stored inside an Excel file (in a sub-file named xl/vbaProject.bin).
+      • If an employee opens it in Microsoft Excel, that hidden code can run Windows commands and steal data or install ransomware.
+      • Our guard: Peeks at the file list inside the .xlsx—if vbaProject.bin exists, reject immediately.
+  2. XXE (XML External Entity attack):
+      • Because each Excel sheet is an .xml file, an attacker can sneak a special XML tag into sheet1.xml that looks like:
+        <!DOCTYPE foo [ <!ENTITY stolen SYSTEM "file:///C:/path/to/.env"> ]>
+
+      • An unsafe XML parser obeys that tag, reads private files off your server (like your .env with your Gemini API key!), and injects the secret into a spreadsheet cell!
+      • Our guard: Scans the .xlsx's XML entries for <!DOCTYPE or <!ENTITY before parsing and rejects it.
+  3. Zip-Bomb (inside an .xlsx):
+      • An attacker compresses a huge 5 GB blank file into a tiny 500 KB .xlsx.
+      • When your server opens it, it expands to 5 GB in RAM/disk and crashes your machine.
+      • Our guard: Checks the uncompressed size header inside the .xlsx before unpacking—if a tiny file claims to expand past our limit (e.g., 100 MB), reject it immediately.
+
+  ──────
+  2. What Are Image Decompression-Bomb and Polyglot Guard?
+
+  1. Image Decompression-Bomb (Pixel Bomb):
+      • Same trick as a Zip-Bomb, but with an image (PNG / JPG / TIFF).
+      • A tiny 100 KB solid-white PNG can claim its dimensions are 50,000 × 50,000 pixels (2.5 billion pixels). Opening it into RAM immediately eats 7.5 GB of memory and freezes your server!
+      • Our guard: Sets Pillow's built-in Image.MAX_IMAGE_PIXELS cap so Pillow checks the header first and safely rejects bomb-sized images before loading pixels.
+  2. Polyglot Guard:
+      • A polyglot is a sneaky file that acts like two file types at once—for example, a valid .jpg photo with hidden <script>...</script> or Windows executable (MZ...) bytes glued onto the end.
+      • Our guard: Verifies magic bytes at the start AND scans for embedded script/executable payloads before processing.
+  ──────
+  3. Why Save Uploads as storage\uploads\<uuid>.dat Instead of .pdf / .jpg?
+
+  Two simple security reasons:
+  1. Never execute uploaded files: On Windows (and some web servers), file extensions like .exe, .bat, .html, .svg, or .js can be executed if opened or served directly. Giving every stored file a neutral .
+  dat extension makes it completely inert raw data.
+  2. Prevent Path Traversal hacks: If an attacker names a file ..\..\Windows\evil.bat and you save it using their filename, it could overwrite system files! Generating a random UUID (9f3a1c2b-....dat)
+  eliminates that risk completely—while we keep their real filename (01_clean_invoice.pdf) safely as plain text in MongoDB.
+  ──────
+  4. Normalized Fingerprint, MongoDB B-Tree Index & 3-Tier Deduplication
+
+  • Normalized Fingerprint (dedupKey):
+      • Imagine PDF 1 says "Northstar Cloud  LLC " + "inv-2026-1001" and PDF 2 says "NORTHSTAR CLOUD LLC" + "INV-2026-1001".
+      • They are the exact same invoice, just different capital letters and spaces!
+      • We clean both to lowercase + single spaces → "northstar cloud llc|inv-2026-1001" (and optionally hash it). That clean value is the Normalized Fingerprint (dedupKey).
+  • MongoDB B-Tree Index (the Dictionary Analogy):
+      • Without an index: MongoDB reads record 1, 2, 3... all the way to record 10,000,000 (slow!).
+      • With a B-Tree Index (invoices.createIndex({ dedupKey: 1 })): MongoDB keeps a sorted alphabetical lookup tree (like a dictionary). Instead of reading 10,000,000 rows, it cuts the list in half
+      repeatedly—finding any exact match out of 10,000,000 records in ~23 steps (~1 millisecond)!
+  • The 3 Tiers Working Together:
+      1. Tier 1 — Exact File Duplicate (documents.fileHash index): Checks the SHA-256 hash of the uploaded file bytes against MongoDB's indexed fileHash. Catches re-uploading the identical file in ~1 ms.
+      2. Tier 2 — Duplicates INSIDE the Same File (Python dict in RAM): While processing a 1,000-page PDF or 1,000-row Excel, Python keeps a seen = {} dictionary in memory (seen[dedupKey] = page). Checking
+      if page 256 duplicates page 100 takes 0.0001 ms with zero database calls.
+      3. Tier 3 — Duplicates AGAINST All Older Files in MongoDB (1 Batch $in Query): Instead of sending 1,000 separate database queries, Python collects all unique dedupKeys from the file and sends ONE
+      single indexed query: invoices.find({ dedupKey: { $in: all_keys } }). Even with millions of existing rows in MongoDB, it finishes in ~15–30 ms.
+
+  ──────
+  5. Live Progress Bar & "No Python Server!" (Your Idea vs. Best Clean Solution)
+
+  First, an important Next.js rule to know for interviews:
+
+  • Even though Next.js keeps frontend and backend code in the same project, the browser (client) can NEVER directly read a local file on the server—browsers are sandboxed for security, so updates must
+  travel from the Next.js server to the browser over HTTP.
+  • Also, having Python write to a local file while Next.js reads the same file risks reading a half-written/corrupted JSON file—whereas MongoDB already handles simultaneous reads/writes safely!
+
+  The clean solution that needs ZERO Python server AND avoids repeated API calls:
+
+  1. Upload Progress Bar: XMLHttpRequest (xhr.upload.onprogress) sends the files in 1 single upload request and reports live upload % straight from the browser—zero extra API calls.
+  2. Live Processing Progress Bar via Next.js SSE (Server-Sent Events):
+      • Instead of the browser firing 100 separate fetch() polling calls, the browser opens ONE single lightweight stream (new EventSource("/api/documents/stream")) to Next.js while jobs are active.
+      • Next.js Server pushes progress updates (12% → 45% → 78% → 100%) down that single connection and closes it automatically as soon as processing finishes.
+      • Built into Next.js natively—zero WebSocket library, zero Python server!
+  3. Bonus — Removing the Python Search Server Too!
+      • Earlier I listed a tiny Python search_service.py for semantic search, but since you don't want a Python server, we can drop it completely!
+      • Here's how: Python worker saves the 768D normalized vectors into both local ChromaDB and a MongoDB embeddings collection. When a user runs a semantic search in Next.js, Next.js calls Gemini's
+      Embedding API directly (1 fetch call) and runs the cosine dot-product right in Node.js in ~3 ms!
+      • That means running your entire app only ever takes 2 simple terminals:
+          1. Next.js App: npm run dev
+          2. Python Background Worker: python worker\main.py (just a queue worker, NOT a web server!)
+
+
+  ──────
+  How does that feel now? Everything super clear and clean? Let me know if you have any more questions or if you're ready to start Milestone 1!
+
+────────────────────────────────────────────────────────────
+> yes now everything feels quite good , all cases and concerns looks well sorted
+  lets proceed with the building
+  and as i said before never run anything on your own, and never access browser debugging tools without ultimate necessity (usually ill provide you the error logs from nodejs terminal and python terminal if
+  happens so)
+  you are allowed to only do the type error check for nextjs app and syntax check for python
+  share any other command execution necessity with me
+  ill execute them manually wherever needed
+
+○ Thought for 1m 32s (Initial modules look exceptionally clean and robust. Designing the extraction module next, leveraging a structured schema with the target model to enforce strict output typing. Inco...)
+● Edited 12 files (requirements.txt, config.py, worker/__init__.py, +9) (ctrl+o to expand)
+
+▸ Thought for 11s, 959 tokens
+
+  I've finished writing the core Python processing modules (security/malware scanner, streaming PDF reader, OpenCV + RapidOCR engine, multi-sheet Excel/XLS/CSV parser, Gemini JSON extractor, deterministic
+  validator, cross-verifier, and ChromaDB/MongoDB embeddings). Next, I'll build the MongoDB repository, live-progress orchestrator, and background queue worker loop.
+
+● Edited 4 files (__init__.py, mongo.py, orchestrator.py, +1) (ctrl+o to expand)
+
+⚠ Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 37h54m26s.
+Error ID: 19ec2e7a-02bc-4a7a-8d30-25a5c89d20ce-137

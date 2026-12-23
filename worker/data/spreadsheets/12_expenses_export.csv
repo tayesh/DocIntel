@@ -1,0 +1,1001 @@
+invoice_number,invoice_date,supplier_name,customer_name,currency,subtotal,tax,total,description
+CSV-2026-0001,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,520.00,41.60,561.60,Electricity & Water Billing - HQ
+CSV-2026-0002,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,"$1,200.00",$96.00,"$1,296.00",Dedicated 10Gbps Business Fiber
+CSV-2026-0003,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,780.00,N/A,780.00,Monthly Office Sanitization
+CSV-2026-0001,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,520.00,41.60,561.60,Electricity & Water Billing - HQ (Duplicate Export Row)
+CSV-2026-0005,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #5
+CSV-2026-0006,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #6
+CSV-2026-0007,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #7
+CSV-2026-0008,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #8
+CSV-2026-0009,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #9
+CSV-2026-0010,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #10
+CSV-2026-0011,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #11
+CSV-2026-0012,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #12
+CSV-2026-0013,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #13
+CSV-2026-0014,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #14
+CSV-2026-0015,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #15
+CSV-2026-0016,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #16
+CSV-2026-0017,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #17
+CSV-2026-0018,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #18
+CSV-2026-0019,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #19
+CSV-2026-0020,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #20
+CSV-2026-0021,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #21
+CSV-2026-0022,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #22
+CSV-2026-0023,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #23
+CSV-2026-0024,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #24
+CSV-2026-0025,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #25
+CSV-2026-0026,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #26
+CSV-2026-0027,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #27
+CSV-2026-0028,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #28
+CSV-2026-0029,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #29
+CSV-2026-0030,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #30
+CSV-2026-0031,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #31
+CSV-2026-0032,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #32
+CSV-2026-0033,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #33
+CSV-2026-0034,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #34
+CSV-2026-0035,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #35
+CSV-2026-0036,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #36
+CSV-2026-0037,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #37
+CSV-2026-0038,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #38
+CSV-2026-0039,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #39
+CSV-2026-0040,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #40
+CSV-2026-0041,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #41
+CSV-2026-0042,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #42
+CSV-2026-0043,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #43
+CSV-2026-0044,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #44
+CSV-2026-0045,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #45
+CSV-2026-0046,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #46
+CSV-2026-0047,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #47
+CSV-2026-0048,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #48
+CSV-2026-0049,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #49
+CSV-2026-0050,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #50
+CSV-2026-0051,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #51
+CSV-2026-0052,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #52
+CSV-2026-0053,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #53
+CSV-2026-0054,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #54
+CSV-2026-0055,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #55
+CSV-2026-0056,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #56
+CSV-2026-0057,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #57
+CSV-2026-0058,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #58
+CSV-2026-0059,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #59
+CSV-2026-0060,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #60
+CSV-2026-0061,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #61
+CSV-2026-0062,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #62
+CSV-2026-0063,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #63
+CSV-2026-0064,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #64
+CSV-2026-0065,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #65
+CSV-2026-0066,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #66
+CSV-2026-0067,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #67
+CSV-2026-0068,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #68
+CSV-2026-0069,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #69
+CSV-2026-0070,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #70
+CSV-2026-0071,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #71
+CSV-2026-0072,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #72
+CSV-2026-0073,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #73
+CSV-2026-0074,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #74
+CSV-2026-0075,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #75
+CSV-2026-0076,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #76
+CSV-2026-0077,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #77
+CSV-2026-0078,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #78
+CSV-2026-0079,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #79
+CSV-2026-0080,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #80
+CSV-2026-0081,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #81
+CSV-2026-0082,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #82
+CSV-2026-0083,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #83
+CSV-2026-0084,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #84
+CSV-2026-0085,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #85
+CSV-2026-0086,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #86
+CSV-2026-0087,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #87
+CSV-2026-0088,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #88
+CSV-2026-0089,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #89
+CSV-2026-0090,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #90
+CSV-2026-0091,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #91
+CSV-2026-0092,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #92
+CSV-2026-0093,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #93
+CSV-2026-0094,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #94
+CSV-2026-0095,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #95
+CSV-2026-0096,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #96
+CSV-2026-0097,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #97
+CSV-2026-0098,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #98
+CSV-2026-0099,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #99
+CSV-2026-0100,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #100
+CSV-2026-0101,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #101
+CSV-2026-0102,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #102
+CSV-2026-0103,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #103
+CSV-2026-0104,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #104
+CSV-2026-0105,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #105
+CSV-2026-0106,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #106
+CSV-2026-0107,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #107
+CSV-2026-0108,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #108
+CSV-2026-0109,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #109
+CSV-2026-0110,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #110
+CSV-2026-0111,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #111
+CSV-2026-0112,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #112
+CSV-2026-0113,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #113
+CSV-2026-0114,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #114
+CSV-2026-0115,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #115
+CSV-2026-0116,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #116
+CSV-2026-0117,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #117
+CSV-2026-0118,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #118
+CSV-2026-0119,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #119
+CSV-2026-0120,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #120
+CSV-2026-0121,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #121
+CSV-2026-0122,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #122
+CSV-2026-0123,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #123
+CSV-2026-0124,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #124
+CSV-2026-0125,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #125
+CSV-2026-0126,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #126
+CSV-2026-0127,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #127
+CSV-2026-0128,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #128
+CSV-2026-0129,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #129
+CSV-2026-0130,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #130
+CSV-2026-0131,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #131
+CSV-2026-0132,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #132
+CSV-2026-0133,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #133
+CSV-2026-0134,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #134
+CSV-2026-0135,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #135
+CSV-2026-0136,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #136
+CSV-2026-0137,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #137
+CSV-2026-0138,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #138
+CSV-2026-0139,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #139
+CSV-2026-0140,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #140
+CSV-2026-0141,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #141
+CSV-2026-0142,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #142
+CSV-2026-0143,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #143
+CSV-2026-0144,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #144
+CSV-2026-0145,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #145
+CSV-2026-0146,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #146
+CSV-2026-0147,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #147
+CSV-2026-0148,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #148
+CSV-2026-0149,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #149
+CSV-2026-0150,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #150
+CSV-2026-0151,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #151
+CSV-2026-0152,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #152
+CSV-2026-0153,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #153
+CSV-2026-0154,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #154
+CSV-2026-0155,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #155
+CSV-2026-0156,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #156
+CSV-2026-0157,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #157
+CSV-2026-0158,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #158
+CSV-2026-0159,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #159
+CSV-2026-0160,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #160
+CSV-2026-0161,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #161
+CSV-2026-0162,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #162
+CSV-2026-0163,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #163
+CSV-2026-0164,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #164
+CSV-2026-0165,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #165
+CSV-2026-0166,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #166
+CSV-2026-0167,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #167
+CSV-2026-0168,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #168
+CSV-2026-0169,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #169
+CSV-2026-0170,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #170
+CSV-2026-0171,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #171
+CSV-2026-0172,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #172
+CSV-2026-0173,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #173
+CSV-2026-0174,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #174
+CSV-2026-0175,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #175
+CSV-2026-0176,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #176
+CSV-2026-0177,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #177
+CSV-2026-0178,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #178
+CSV-2026-0179,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #179
+CSV-2026-0180,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #180
+CSV-2026-0181,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #181
+CSV-2026-0182,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #182
+CSV-2026-0183,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #183
+CSV-2026-0184,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #184
+CSV-2026-0185,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #185
+CSV-2026-0186,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #186
+CSV-2026-0187,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #187
+CSV-2026-0188,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #188
+CSV-2026-0189,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #189
+CSV-2026-0190,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #190
+CSV-2026-0191,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #191
+CSV-2026-0192,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #192
+CSV-2026-0193,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #193
+CSV-2026-0194,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #194
+CSV-2026-0195,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #195
+CSV-2026-0196,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #196
+CSV-2026-0197,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #197
+CSV-2026-0198,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #198
+CSV-2026-0199,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #199
+CSV-2026-0200,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #200
+CSV-2026-0201,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #201
+CSV-2026-0202,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #202
+CSV-2026-0203,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #203
+CSV-2026-0204,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #204
+CSV-2026-0205,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #205
+CSV-2026-0206,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #206
+CSV-2026-0207,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #207
+CSV-2026-0208,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #208
+CSV-2026-0209,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #209
+CSV-2026-0210,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #210
+CSV-2026-0211,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #211
+CSV-2026-0212,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #212
+CSV-2026-0213,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #213
+CSV-2026-0214,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #214
+CSV-2026-0215,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #215
+CSV-2026-0216,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #216
+CSV-2026-0217,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #217
+CSV-2026-0218,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #218
+CSV-2026-0219,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #219
+CSV-2026-0220,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #220
+CSV-2026-0221,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #221
+CSV-2026-0222,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #222
+CSV-2026-0223,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #223
+CSV-2026-0224,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #224
+CSV-2026-0225,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #225
+CSV-2026-0226,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #226
+CSV-2026-0227,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #227
+CSV-2026-0228,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #228
+CSV-2026-0229,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #229
+CSV-2026-0230,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #230
+CSV-2026-0231,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #231
+CSV-2026-0232,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #232
+CSV-2026-0233,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #233
+CSV-2026-0234,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #234
+CSV-2026-0235,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #235
+CSV-2026-0236,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #236
+CSV-2026-0237,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #237
+CSV-2026-0238,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #238
+CSV-2026-0239,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #239
+CSV-2026-0240,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #240
+CSV-2026-0241,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #241
+CSV-2026-0242,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #242
+CSV-2026-0243,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #243
+CSV-2026-0244,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #244
+CSV-2026-0245,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #245
+CSV-2026-0246,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #246
+CSV-2026-0247,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #247
+CSV-2026-0248,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #248
+CSV-2026-0249,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #249
+CSV-2026-0250,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #250
+CSV-2026-0251,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #251
+CSV-2026-0252,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #252
+CSV-2026-0253,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #253
+CSV-2026-0254,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #254
+CSV-2026-0255,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #255
+CSV-2026-0256,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #256
+CSV-2026-0257,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #257
+CSV-2026-0258,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #258
+CSV-2026-0259,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #259
+CSV-2026-0260,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #260
+CSV-2026-0261,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #261
+CSV-2026-0262,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #262
+CSV-2026-0263,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #263
+CSV-2026-0264,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #264
+CSV-2026-0265,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #265
+CSV-2026-0266,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #266
+CSV-2026-0267,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #267
+CSV-2026-0268,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #268
+CSV-2026-0269,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #269
+CSV-2026-0270,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #270
+CSV-2026-0271,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #271
+CSV-2026-0272,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #272
+CSV-2026-0273,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #273
+CSV-2026-0274,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #274
+CSV-2026-0275,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #275
+CSV-2026-0276,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #276
+CSV-2026-0277,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #277
+CSV-2026-0278,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #278
+CSV-2026-0279,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #279
+CSV-2026-0280,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #280
+CSV-2026-0281,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #281
+CSV-2026-0282,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #282
+CSV-2026-0283,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #283
+CSV-2026-0284,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #284
+CSV-2026-0285,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #285
+CSV-2026-0286,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #286
+CSV-2026-0287,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #287
+CSV-2026-0288,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #288
+CSV-2026-0289,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #289
+CSV-2026-0290,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #290
+CSV-2026-0291,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #291
+CSV-2026-0292,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #292
+CSV-2026-0293,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #293
+CSV-2026-0294,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #294
+CSV-2026-0295,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #295
+CSV-2026-0296,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #296
+CSV-2026-0297,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #297
+CSV-2026-0298,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #298
+CSV-2026-0299,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #299
+CSV-2026-0300,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #300
+CSV-2026-0301,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #301
+CSV-2026-0302,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #302
+CSV-2026-0303,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #303
+CSV-2026-0304,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #304
+CSV-2026-0305,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #305
+CSV-2026-0306,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #306
+CSV-2026-0307,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #307
+CSV-2026-0308,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #308
+CSV-2026-0309,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #309
+CSV-2026-0310,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #310
+CSV-2026-0311,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #311
+CSV-2026-0312,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #312
+CSV-2026-0313,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #313
+CSV-2026-0314,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #314
+CSV-2026-0315,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #315
+CSV-2026-0316,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #316
+CSV-2026-0317,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #317
+CSV-2026-0318,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #318
+CSV-2026-0319,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #319
+CSV-2026-0320,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #320
+CSV-2026-0321,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #321
+CSV-2026-0322,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #322
+CSV-2026-0323,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #323
+CSV-2026-0324,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #324
+CSV-2026-0325,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #325
+CSV-2026-0326,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #326
+CSV-2026-0327,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #327
+CSV-2026-0328,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #328
+CSV-2026-0329,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #329
+CSV-2026-0330,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #330
+CSV-2026-0331,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #331
+CSV-2026-0332,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #332
+CSV-2026-0333,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,406.80,Regional Parcel Shipment #333
+CSV-2026-0334,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #334
+CSV-2026-0335,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #335
+CSV-2026-0336,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #336
+CSV-2026-0337,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #337
+CSV-2026-0338,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #338
+CSV-2026-0339,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #339
+CSV-2026-0340,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #340
+CSV-2026-0341,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #341
+CSV-2026-0342,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #342
+CSV-2026-0343,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #343
+CSV-2026-0344,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #344
+CSV-2026-0345,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #345
+CSV-2026-0346,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #346
+CSV-2026-0347,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #347
+CSV-2026-0348,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #348
+CSV-2026-0349,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #349
+CSV-2026-0350,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #350
+CSV-2026-0351,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #351
+CSV-2026-0352,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #352
+CSV-2026-0353,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #353
+CSV-2026-0354,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #354
+CSV-2026-0355,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #355
+CSV-2026-0356,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #356
+CSV-2026-0357,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #357
+CSV-2026-0358,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #358
+CSV-2026-0359,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #359
+CSV-2026-0360,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #360
+CSV-2026-0361,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #361
+CSV-2026-0362,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #362
+CSV-2026-0363,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #363
+CSV-2026-0364,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #364
+CSV-2026-0365,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #365
+CSV-2026-0366,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #366
+CSV-2026-0367,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #367
+CSV-2026-0368,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #368
+CSV-2026-0369,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #369
+CSV-2026-0370,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #370
+CSV-2026-0371,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #371
+CSV-2026-0372,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #372
+CSV-2026-0373,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #373
+CSV-2026-0374,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #374
+CSV-2026-0375,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #375
+CSV-2026-0376,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #376
+CSV-2026-0377,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #377
+CSV-2026-0378,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #378
+CSV-2026-0379,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #379
+CSV-2026-0380,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #380
+CSV-2026-0381,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #381
+CSV-2026-0382,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #382
+CSV-2026-0383,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #383
+CSV-2026-0384,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #384
+CSV-2026-0385,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #385
+CSV-2026-0386,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #386
+CSV-2026-0387,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #387
+CSV-2026-0388,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #388
+CSV-2026-0389,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #389
+CSV-2026-0390,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #390
+CSV-2026-0391,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #391
+CSV-2026-0392,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #392
+CSV-2026-0393,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #393
+CSV-2026-0394,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #394
+CSV-2026-0395,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #395
+CSV-2026-0396,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #396
+CSV-2026-0397,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #397
+CSV-2026-0398,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #398
+CSV-2026-0399,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #399
+CSV-2026-0400,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #400
+CSV-2026-0401,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #401
+CSV-2026-0402,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #402
+CSV-2026-0403,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #403
+CSV-2026-0404,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #404
+CSV-2026-0405,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #405
+CSV-2026-0406,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #406
+CSV-2026-0407,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #407
+CSV-2026-0408,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #408
+CSV-2026-0409,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #409
+CSV-2026-0410,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #410
+CSV-2026-0411,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #411
+CSV-2026-0412,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #412
+CSV-2026-0413,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #413
+CSV-2026-0414,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #414
+CSV-2026-0415,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #415
+CSV-2026-0416,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #416
+CSV-2026-0417,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #417
+CSV-2026-0418,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #418
+CSV-2026-0419,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #419
+CSV-2026-0420,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #420
+CSV-2026-0421,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #421
+CSV-2026-0422,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #422
+CSV-2026-0423,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #423
+CSV-2026-0424,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #424
+CSV-2026-0425,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #425
+CSV-2026-0426,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #426
+CSV-2026-0427,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #427
+CSV-2026-0428,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #428
+CSV-2026-0429,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #429
+CSV-2026-0430,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #430
+CSV-2026-0431,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #431
+CSV-2026-0432,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #432
+CSV-2026-0433,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #433
+CSV-2026-0434,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #434
+CSV-2026-0435,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #435
+CSV-2026-0436,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #436
+CSV-2026-0437,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #437
+CSV-2026-0438,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #438
+CSV-2026-0439,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #439
+CSV-2026-0440,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #440
+CSV-2026-0441,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #441
+CSV-2026-0442,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #442
+CSV-2026-0443,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #443
+CSV-2026-0444,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #444
+CSV-2026-0445,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #445
+CSV-2026-0446,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #446
+CSV-2026-0447,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #447
+CSV-2026-0448,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #448
+CSV-2026-0449,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #449
+CSV-2026-0450,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #450
+CSV-2026-0451,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #451
+CSV-2026-0452,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #452
+CSV-2026-0453,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #453
+CSV-2026-0454,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #454
+CSV-2026-0455,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #455
+CSV-2026-0456,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #456
+CSV-2026-0457,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #457
+CSV-2026-0458,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #458
+CSV-2026-0459,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #459
+CSV-2026-0460,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #460
+CSV-2026-0461,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #461
+CSV-2026-0462,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #462
+CSV-2026-0463,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #463
+CSV-2026-0464,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #464
+CSV-2026-0465,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #465
+CSV-2026-0466,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #466
+CSV-2026-0467,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #467
+CSV-2026-0468,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #468
+CSV-2026-0469,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #469
+CSV-2026-0470,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #470
+CSV-2026-0471,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #471
+CSV-2026-0472,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #472
+CSV-2026-0473,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #473
+CSV-2026-0474,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #474
+CSV-2026-0475,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #475
+CSV-2026-0476,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #476
+CSV-2026-0477,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #477
+CSV-2026-0478,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #478
+CSV-2026-0479,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #479
+CSV-2026-0480,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #480
+CSV-2026-0481,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #481
+CSV-2026-0482,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #482
+CSV-2026-0483,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #483
+CSV-2026-0484,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #484
+CSV-2026-0485,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #485
+CSV-2026-0486,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #486
+CSV-2026-0487,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #487
+CSV-2026-0488,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #488
+CSV-2026-0489,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #489
+CSV-2026-0490,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #490
+CSV-2026-0491,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #491
+CSV-2026-0492,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #492
+CSV-2026-0493,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #493
+CSV-2026-0494,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #494
+CSV-2026-0495,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #495
+CSV-2026-0496,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #496
+CSV-2026-0497,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #497
+CSV-2026-0498,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #498
+CSV-2026-0499,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #499
+CSV-2026-0500,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #500
+CSV-2026-0501,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #501
+CSV-2026-0502,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #502
+CSV-2026-0503,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #503
+CSV-2026-0504,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #504
+CSV-2026-0505,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #505
+CSV-2026-0506,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #506
+CSV-2026-0507,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #507
+CSV-2026-0508,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #508
+CSV-2026-0509,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #509
+CSV-2026-0510,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #510
+CSV-2026-0511,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #511
+CSV-2026-0512,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #512
+CSV-2026-0513,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #513
+CSV-2026-0514,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #514
+CSV-2026-0515,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #515
+CSV-2026-0516,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #516
+CSV-2026-0517,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #517
+CSV-2026-0518,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #518
+CSV-2026-0519,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #519
+CSV-2026-0520,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #520
+CSV-2026-0521,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #521
+CSV-2026-0522,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #522
+CSV-2026-0523,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #523
+CSV-2026-0524,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #524
+CSV-2026-0525,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #525
+CSV-2026-0526,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #526
+CSV-2026-0527,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #527
+CSV-2026-0528,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #528
+CSV-2026-0529,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #529
+CSV-2026-0530,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #530
+CSV-2026-0531,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #531
+CSV-2026-0532,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #532
+CSV-2026-0533,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #533
+CSV-2026-0534,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #534
+CSV-2026-0535,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #535
+CSV-2026-0536,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #536
+CSV-2026-0537,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #537
+CSV-2026-0538,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #538
+CSV-2026-0539,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #539
+CSV-2026-0540,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #540
+CSV-2026-0541,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #541
+CSV-2026-0542,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #542
+CSV-2026-0543,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #543
+CSV-2026-0544,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #544
+CSV-2026-0545,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #545
+CSV-2026-0546,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #546
+CSV-2026-0547,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #547
+CSV-2026-0548,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #548
+CSV-2026-0549,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #549
+CSV-2026-0550,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #550
+CSV-2026-0551,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #551
+CSV-2026-0552,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #552
+CSV-2026-0553,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #553
+CSV-2026-0554,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #554
+CSV-2026-0555,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #555
+CSV-2026-0556,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #556
+CSV-2026-0557,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #557
+CSV-2026-0558,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #558
+CSV-2026-0559,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #559
+CSV-2026-0560,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #560
+CSV-2026-0561,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #561
+CSV-2026-0562,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #562
+CSV-2026-0563,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #563
+CSV-2026-0564,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #564
+CSV-2026-0565,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #565
+CSV-2026-0566,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #566
+CSV-2026-0567,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #567
+CSV-2026-0568,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #568
+CSV-2026-0569,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #569
+CSV-2026-0570,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #570
+CSV-2026-0571,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #571
+CSV-2026-0572,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #572
+CSV-2026-0573,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #573
+CSV-2026-0574,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #574
+CSV-2026-0575,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #575
+CSV-2026-0576,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #576
+CSV-2026-0577,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #577
+CSV-2026-0578,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #578
+CSV-2026-0579,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #579
+CSV-2026-0580,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #580
+CSV-2026-0581,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #581
+CSV-2026-0582,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #582
+CSV-2026-0583,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #583
+CSV-2026-0584,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #584
+CSV-2026-0585,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #585
+CSV-2026-0586,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #586
+CSV-2026-0587,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #587
+CSV-2026-0588,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #588
+CSV-2026-0589,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #589
+CSV-2026-0590,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #590
+CSV-2026-0591,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #591
+CSV-2026-0592,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #592
+CSV-2026-0593,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #593
+CSV-2026-0594,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #594
+CSV-2026-0595,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #595
+CSV-2026-0596,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #596
+CSV-2026-0597,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #597
+CSV-2026-0598,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #598
+CSV-2026-0599,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #599
+CSV-2026-0600,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #600
+CSV-2026-0601,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #601
+CSV-2026-0602,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #602
+CSV-2026-0603,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #603
+CSV-2026-0604,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #604
+CSV-2026-0605,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #605
+CSV-2026-0606,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #606
+CSV-2026-0607,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #607
+CSV-2026-0608,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #608
+CSV-2026-0609,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #609
+CSV-2026-0610,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #610
+CSV-2026-0611,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #611
+CSV-2026-0612,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #612
+CSV-2026-0613,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #613
+CSV-2026-0614,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #614
+CSV-2026-0615,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #615
+CSV-2026-0616,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #616
+CSV-2026-0617,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #617
+CSV-2026-0618,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #618
+CSV-2026-0619,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #619
+CSV-2026-0620,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #620
+CSV-2026-0621,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #621
+CSV-2026-0622,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #622
+CSV-2026-0623,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #623
+CSV-2026-0624,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #624
+CSV-2026-0625,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #625
+CSV-2026-0626,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #626
+CSV-2026-0627,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #627
+CSV-2026-0628,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #628
+CSV-2026-0629,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #629
+CSV-2026-0630,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #630
+CSV-2026-0631,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #631
+CSV-2026-0632,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #632
+CSV-2026-0633,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #633
+CSV-2026-0634,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #634
+CSV-2026-0635,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #635
+CSV-2026-0636,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #636
+CSV-2026-0637,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #637
+CSV-2026-0638,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #638
+CSV-2026-0639,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #639
+CSV-2026-0640,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #640
+CSV-2026-0641,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #641
+CSV-2026-0642,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #642
+CSV-2026-0643,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #643
+CSV-2026-0644,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #644
+CSV-2026-0645,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #645
+CSV-2026-0646,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #646
+CSV-2026-0647,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #647
+CSV-2026-0648,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #648
+CSV-2026-0649,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #649
+CSV-2026-0650,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #650
+CSV-2026-0651,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #651
+CSV-2026-0652,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #652
+CSV-2026-0653,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #653
+CSV-2026-0654,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #654
+CSV-2026-0655,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #655
+CSV-2026-0656,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #656
+CSV-2026-0657,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #657
+CSV-2026-0658,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #658
+CSV-2026-0659,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #659
+CSV-2026-0660,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #660
+CSV-2026-0661,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #661
+CSV-2026-0662,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #662
+CSV-2026-0663,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #663
+CSV-2026-0664,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #664
+CSV-2026-0665,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #665
+CSV-2026-0666,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #666
+CSV-2026-0667,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #667
+CSV-2026-0668,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #668
+CSV-2026-0669,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #669
+CSV-2026-0670,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #670
+CSV-2026-0671,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #671
+CSV-2026-0672,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #672
+CSV-2026-0673,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #673
+CSV-2026-0674,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #674
+CSV-2026-0675,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #675
+CSV-2026-0676,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #676
+CSV-2026-0677,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #677
+CSV-2026-0678,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #678
+CSV-2026-0679,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #679
+CSV-2026-0680,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #680
+CSV-2026-0681,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #681
+CSV-2026-0682,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #682
+CSV-2026-0683,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #683
+CSV-2026-0684,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #684
+CSV-2026-0685,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #685
+CSV-2026-0686,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #686
+CSV-2026-0687,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #687
+CSV-2026-0688,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #688
+CSV-2026-0689,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #689
+CSV-2026-0690,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #690
+CSV-2026-0691,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #691
+CSV-2026-0692,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #692
+CSV-2026-0693,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #693
+CSV-2026-0694,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #694
+CSV-2026-0695,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #695
+CSV-2026-0696,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #696
+CSV-2026-0697,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #697
+CSV-2026-0698,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #698
+CSV-2026-0699,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #699
+CSV-2026-0700,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,TBD,102.60,Monthly Utility Service #700
+CSV-2026-0701,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #701
+CSV-2026-0702,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #702
+CSV-2026-0703,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #703
+CSV-2026-0704,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #704
+CSV-2026-0705,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #705
+CSV-2026-0706,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #706
+CSV-2026-0707,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #707
+CSV-2026-0708,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #708
+CSV-2026-0709,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #709
+CSV-2026-0710,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #710
+CSV-2026-0711,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #711
+CSV-2026-0712,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #712
+CSV-2026-0713,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #713
+CSV-2026-0714,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #714
+CSV-2026-0715,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #715
+CSV-2026-0716,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #716
+CSV-2026-0717,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #717
+CSV-2026-0718,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #718
+CSV-2026-0719,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #719
+CSV-2026-0720,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #720
+CSV-2026-0721,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #721
+CSV-2026-0722,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #722
+CSV-2026-0723,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #723
+CSV-2026-0724,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #724
+CSV-2026-0725,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #725
+CSV-2026-0726,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #726
+CSV-2026-0727,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #727
+CSV-2026-0728,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #728
+CSV-2026-0729,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #729
+CSV-2026-0730,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #730
+CSV-2026-0731,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #731
+CSV-2026-0732,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #732
+CSV-2026-0733,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #733
+CSV-2026-0734,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #734
+CSV-2026-0735,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #735
+CSV-2026-0736,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #736
+CSV-2026-0737,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #737
+CSV-2026-0738,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #738
+CSV-2026-0739,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #739
+CSV-2026-0740,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #740
+CSV-2026-0741,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #741
+CSV-2026-0742,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #742
+CSV-2026-0743,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #743
+CSV-2026-0744,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #744
+CSV-2026-0745,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #745
+CSV-2026-0746,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #746
+CSV-2026-0747,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #747
+CSV-2026-0748,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #748
+CSV-2026-0749,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #749
+CSV-2026-0750,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #750
+CSV-2026-0751,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #751
+CSV-2026-0752,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #752
+CSV-2026-0753,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #753
+CSV-2026-0754,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #754
+CSV-2026-0755,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #755
+CSV-2026-0756,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #756
+CSV-2026-0757,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #757
+CSV-2026-0758,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #758
+CSV-2026-0759,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #759
+CSV-2026-0760,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #760
+CSV-2026-0761,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #761
+CSV-2026-0762,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #762
+CSV-2026-0763,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #763
+CSV-2026-0764,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #764
+CSV-2026-0765,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #765
+CSV-2026-0766,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #766
+CSV-2026-0767,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #767
+CSV-2026-0768,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #768
+CSV-2026-0769,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #769
+CSV-2026-0770,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #770
+CSV-2026-0771,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #771
+CSV-2026-0772,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #772
+CSV-2026-0773,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #773
+CSV-2026-0774,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #774
+CSV-2026-0775,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #775
+CSV-2026-0776,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #776
+CSV-2026-0777,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #777
+CSV-2026-0778,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #778
+CSV-2026-0779,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #779
+CSV-2026-0780,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #780
+CSV-2026-0781,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #781
+CSV-2026-0782,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #782
+CSV-2026-0783,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #783
+CSV-2026-0784,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #784
+CSV-2026-0785,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #785
+CSV-2026-0786,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #786
+CSV-2026-0787,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #787
+CSV-2026-0788,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #788
+CSV-2026-0789,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #789
+CSV-2026-0790,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #790
+CSV-2026-0791,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #791
+CSV-2026-0792,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #792
+CSV-2026-0793,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #793
+CSV-2026-0794,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #794
+CSV-2026-0795,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #795
+CSV-2026-0796,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #796
+CSV-2026-0797,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #797
+CSV-2026-0798,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #798
+CSV-2026-0799,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #799
+CSV-2026-0800,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #800
+CSV-2026-0801,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #801
+CSV-2026-0802,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #802
+CSV-2026-0803,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #803
+CSV-2026-0804,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #804
+CSV-2026-0805,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #805
+CSV-2026-0806,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #806
+CSV-2026-0807,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #807
+CSV-2026-0808,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #808
+CSV-2026-0809,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #809
+CSV-2026-0810,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #810
+CSV-2026-0811,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #811
+CSV-2026-0812,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #812
+CSV-2026-0813,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #813
+CSV-2026-0814,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #814
+CSV-2026-0815,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #815
+CSV-2026-0816,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #816
+CSV-2026-0817,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #817
+CSV-2026-0818,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #818
+CSV-2026-0819,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #819
+CSV-2026-0820,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #820
+CSV-2026-0821,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #821
+CSV-2026-0822,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #822
+CSV-2026-0823,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #823
+CSV-2026-0824,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #824
+CSV-2026-0825,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #825
+CSV-2026-0826,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #826
+CSV-2026-0827,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #827
+CSV-2026-0828,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #828
+CSV-2026-0829,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #829
+CSV-2026-0830,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #830
+CSV-2026-0831,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #831
+CSV-2026-0832,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #832
+CSV-2026-0833,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #833
+CSV-2026-0834,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #834
+CSV-2026-0835,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #835
+CSV-2026-0836,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #836
+CSV-2026-0837,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #837
+CSV-2026-0838,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #838
+CSV-2026-0839,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #839
+CSV-2026-0840,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #840
+CSV-2026-0841,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #841
+CSV-2026-0842,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #842
+CSV-2026-0843,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #843
+CSV-2026-0844,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #844
+CSV-2026-0845,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #845
+CSV-2026-0846,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #846
+CSV-2026-0847,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #847
+CSV-2026-0848,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #848
+CSV-2026-0849,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #849
+CSV-2026-0050,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #850
+CSV-2026-0851,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #851
+CSV-2026-0852,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #852
+CSV-2026-0853,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #853
+CSV-2026-0854,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #854
+CSV-2026-0855,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #855
+CSV-2026-0856,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #856
+CSV-2026-0857,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #857
+CSV-2026-0858,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #858
+CSV-2026-0859,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #859
+CSV-2026-0860,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #860
+CSV-2026-0861,2026-11-22,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #861
+CSV-2026-0862,2026-11-23,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #862
+CSV-2026-0863,2026-11-24,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #863
+CSV-2026-0864,2026-11-25,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #864
+CSV-2026-0865,2026-11-26,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #865
+CSV-2026-0866,2026-11-27,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #866
+CSV-2026-0867,2026-11-28,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #867
+CSV-2026-0868,2026-11-01,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #868
+CSV-2026-0869,2026-11-02,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #869
+CSV-2026-0870,2026-11-03,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #870
+CSV-2026-0871,2026-11-04,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #871
+CSV-2026-0872,2026-11-05,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #872
+CSV-2026-0873,2026-11-06,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #873
+CSV-2026-0874,2026-11-07,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #874
+CSV-2026-0875,2026-11-08,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #875
+CSV-2026-0876,2026-11-09,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #876
+CSV-2026-0877,2026-11-10,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #877
+CSV-2026-0878,2026-11-11,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #878
+CSV-2026-0879,2026-11-12,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #879
+CSV-2026-0880,2026-11-13,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #880
+CSV-2026-0881,2026-11-14,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #881
+CSV-2026-0882,2026-11-15,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #882
+CSV-2026-0883,2026-11-16,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #883
+CSV-2026-0884,2026-11-17,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #884
+CSV-2026-0885,2026-11-18,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #885
+CSV-2026-0886,2026-11-19,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #886
+CSV-2026-0887,2026-11-20,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #887
+CSV-2026-0888,2026-11-21,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #888
+CSV-2026-0889,2026-11-22,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #889
+CSV-2026-0890,2026-11-23,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #890
+CSV-2026-0891,2026-11-24,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #891
+CSV-2026-0892,2026-11-25,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #892
+CSV-2026-0893,2026-11-26,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #893
+CSV-2026-0894,2026-11-27,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #894
+CSV-2026-0895,2026-11-28,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #895
+CSV-2026-0896,2026-11-01,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #896
+CSV-2026-0897,2026-11-02,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #897
+CSV-2026-0898,2026-11-03,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #898
+CSV-2026-0899,2026-11-04,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #899
+CSV-2026-0900,2026-11-05,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #900
+CSV-2026-0901,2026-11-06,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #901
+CSV-2026-0902,2026-11-07,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #902
+CSV-2026-0903,2026-11-08,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #903
+CSV-2026-0904,2026-11-09,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #904
+CSV-2026-0905,2026-11-10,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #905
+CSV-2026-0906,2026-11-11,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #906
+CSV-2026-0907,2026-11-12,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #907
+CSV-2026-0908,2026-11-13,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #908
+CSV-2026-0909,2026-11-14,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #909
+CSV-2026-0910,2026-11-15,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #910
+CSV-2026-0911,2026-11-16,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #911
+CSV-2026-0912,2026-11-17,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #912
+CSV-2026-0913,2026-11-18,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #913
+CSV-2026-0914,2026-11-19,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #914
+CSV-2026-0915,2026-11-20,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #915
+CSV-2026-0916,2026-11-21,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #916
+CSV-2026-0917,2026-11-22,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #917
+CSV-2026-0918,2026-11-23,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #918
+CSV-2026-0919,2026-11-24,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #919
+CSV-2026-0920,2026-11-25,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #920
+CSV-2026-0921,2026-11-26,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #921
+CSV-2026-0922,2026-11-27,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #922
+CSV-2026-0923,2026-11-28,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #923
+CSV-2026-0924,2026-11-01,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #924
+CSV-2026-0925,2026-11-02,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #925
+CSV-2026-0926,2026-11-03,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #926
+CSV-2026-0927,2026-11-04,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #927
+CSV-2026-0928,2026-11-05,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #928
+CSV-2026-0929,2026-11-06,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #929
+CSV-2026-0930,2026-11-07,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #930
+CSV-2026-0931,2026-11-08,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #931
+CSV-2026-0932,2026-11-09,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #932
+CSV-2026-0933,2026-11-10,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #933
+CSV-2026-0934,2026-11-11,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #934
+CSV-2026-0935,2026-11-12,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #935
+CSV-2026-0936,2026-11-13,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #936
+CSV-2026-0937,2026-11-14,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #937
+CSV-2026-0938,2026-11-15,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #938
+CSV-2026-0939,2026-11-16,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #939
+CSV-2026-0940,2026-11-17,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #940
+CSV-2026-0941,2026-11-18,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #941
+CSV-2026-0942,2026-11-19,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #942
+CSV-2026-0943,2026-11-20,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #943
+CSV-2026-0944,2026-11-21,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #944
+CSV-2026-0945,2026-11-22,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #945
+CSV-2026-0946,2026-11-23,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #946
+CSV-2026-0947,2026-11-24,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #947
+CSV-2026-0948,2026-11-25,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #948
+CSV-2026-0949,2026-11-26,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #949
+CSV-2026-0950,2026-11-27,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #950
+CSV-2026-0951,2026-11-28,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #951
+CSV-2026-0952,2026-11-01,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #952
+CSV-2026-0953,2026-11-02,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #953
+CSV-2026-0954,2026-11-03,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #954
+CSV-2026-0955,2026-11-04,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #955
+CSV-2026-0956,2026-11-05,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #956
+CSV-2026-0957,2026-11-06,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #957
+CSV-2026-0958,2026-11-07,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #958
+CSV-2026-0959,2026-11-08,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #959
+CSV-2026-0960,2026-11-09,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #960
+CSV-2026-0961,2026-11-10,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #961
+CSV-2026-0962,2026-11-11,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #962
+CSV-2026-0963,2026-11-12,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #963
+CSV-2026-0964,2026-11-13,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #964
+CSV-2026-0965,2026-11-14,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #965
+CSV-2026-0966,2026-11-15,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #966
+CSV-2026-0967,2026-11-16,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #967
+CSV-2026-0968,2026-11-17,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #968
+CSV-2026-0969,2026-11-18,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #969
+CSV-2026-0970,2026-11-19,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #970
+CSV-2026-0971,2026-11-20,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #971
+CSV-2026-0972,2026-11-21,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #972
+CSV-2026-0973,2026-11-22,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #973
+CSV-2026-0974,2026-11-23,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #974
+CSV-2026-0975,2026-11-24,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #975
+CSV-2026-0976,2026-11-25,FiberNet Telecom,Apex Retail Holdings Inc.,USD,125.00,10.00,135.00,Branch Internet Connectivity #976
+CSV-2026-0977,2026-11-26,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,155.00,12.40,167.40,Scheduled Maintenance Visit #977
+CSV-2026-0978,2026-11-27,QuickShip Logistics,Apex Retail Holdings Inc.,USD,185.00,14.80,199.80,Regional Parcel Shipment #978
+CSV-2026-0979,2026-11-28,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,215.00,17.20,232.20,Offsite Automated Backup #979
+CSV-2026-0980,2026-11-01,City Utilities Corp.,Apex Retail Holdings Inc.,USD,245.00,19.60,264.60,Monthly Utility Service #980
+CSV-2026-0981,2026-11-02,FiberNet Telecom,Apex Retail Holdings Inc.,USD,275.00,22.00,297.00,Branch Internet Connectivity #981
+CSV-2026-0982,2026-11-03,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,305.00,24.40,329.40,Scheduled Maintenance Visit #982
+CSV-2026-0983,2026-11-04,QuickShip Logistics,Apex Retail Holdings Inc.,USD,335.00,26.80,361.80,Regional Parcel Shipment #983
+CSV-2026-0984,2026-11-05,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,365.00,29.20,394.20,Offsite Automated Backup #984
+CSV-2026-0985,2026-11-06,City Utilities Corp.,Apex Retail Holdings Inc.,USD,395.00,31.60,426.60,Monthly Utility Service #985
+CSV-2026-0986,2026-11-07,FiberNet Telecom,Apex Retail Holdings Inc.,USD,425.00,34.00,459.00,Branch Internet Connectivity #986
+CSV-2026-0987,2026-11-08,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,455.00,36.40,491.40,Scheduled Maintenance Visit #987
+CSV-2026-0988,2026-11-09,QuickShip Logistics,Apex Retail Holdings Inc.,USD,485.00,38.80,523.80,Regional Parcel Shipment #988
+CSV-2026-0989,2026-11-10,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,515.00,41.20,556.20,Offsite Automated Backup #989
+CSV-2026-0990,2026-11-11,City Utilities Corp.,Apex Retail Holdings Inc.,USD,545.00,43.60,588.60,Monthly Utility Service #990
+CSV-2026-0991,2026-11-12,FiberNet Telecom,Apex Retail Holdings Inc.,USD,575.00,46.00,621.00,Branch Internet Connectivity #991
+CSV-2026-0992,2026-11-13,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,605.00,48.40,653.40,Scheduled Maintenance Visit #992
+CSV-2026-0993,2026-11-14,QuickShip Logistics,Apex Retail Holdings Inc.,USD,635.00,50.80,685.80,Regional Parcel Shipment #993
+CSV-2026-0994,2026-11-15,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,665.00,53.20,718.20,Offsite Automated Backup #994
+CSV-2026-0995,2026-11-16,City Utilities Corp.,Apex Retail Holdings Inc.,USD,695.00,55.60,750.60,Monthly Utility Service #995
+CSV-2026-0996,2026-11-17,FiberNet Telecom,Apex Retail Holdings Inc.,USD,725.00,58.00,783.00,Branch Internet Connectivity #996
+CSV-2026-0997,2026-11-18,CleanSpace Facility Mgmt,Apex Retail Holdings Inc.,USD,755.00,60.40,815.40,Scheduled Maintenance Visit #997
+CSV-2026-0998,2026-11-19,QuickShip Logistics,Apex Retail Holdings Inc.,USD,785.00,62.80,847.80,Regional Parcel Shipment #998
+CSV-2026-0999,2026-11-20,Apex Cloud Backup,Apex Retail Holdings Inc.,USD,815.00,65.20,880.20,Offsite Automated Backup #999
+CSV-2026-1000,2026-11-21,City Utilities Corp.,Apex Retail Holdings Inc.,USD,95.00,7.60,102.60,Monthly Utility Service #1000

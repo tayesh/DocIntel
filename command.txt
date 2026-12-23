@@ -1,0 +1,15 @@
+=== Run Semantic Search Visualizer (10 Coordinates) ===
+python scripts\semantic_demo\visualize_semantic_search.py
+
+=== Open the Generated 2D Map Image ===
+start scripts\semantic_demo\semantic_map.png
+
+=== Try 20 Coordinates ===
+python scripts\semantic_demo\visualize_semantic_search.py --dim 20
+
+=== Try Other Search Queries ===
+python scripts\semantic_demo\visualize_semantic_search.py --dim 10 --query "morning snacks and coffee"
+python scripts\semantic_demo\visualize_semantic_search.py --dim 10 --query "international ocean cargo shipping"
+
+=== Compare With Full 768 Coordinates ===
+python scripts\semantic_demo\visualize_semantic_search.py --dim 768
